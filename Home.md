@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><p>Below is a <strong>complete, single copy-paste Wiki Home page</strong> for the repository. It is written as a GitHub Wiki page rather than a README, so it focuses on <strong>what the project is, how the systems work, architecture, mechanics, progression, data sources, development, and roadmap</strong>.</p><pre><code class="language-markdown"># Hangman Reimagined
+<!--StartFragment--><html><head></head><body><pre><code class="language-markdown"># Hangman Reimagined
 
 &gt; A modern, vocabulary-driven interpretation of the classic Hangman game.
 
